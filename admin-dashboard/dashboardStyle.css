@@ -2,7 +2,8 @@
     --font-s: 0.85rem;
     --font-m: 1rem;
     --font-l: 1.25rem;
-    --font-xl: 3rem;
+    --font-xl: 1.5rem;
+    --font-xxl: 3rem;
 }
 
 html{
@@ -15,8 +16,8 @@ body{
 
     height: 100vh;
     display: grid;
-    grid-template-columns: 1fr 4fr;
-    grid-template-rows: 1fr 4fr;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: 1fr 5fr;
     grid-template-areas: 
     'sidebar topbar'
     'sidebar dashboard';
@@ -276,7 +277,7 @@ body > div{
 
 .project-section > p{
     color: black;
-    font-size: inherit;
+    font-size: var(--font-l);
     font-weight: 600;
 }
 
@@ -328,4 +329,29 @@ body > div{
     align-self: flex-end;
     padding-right: 40px;
     padding-bottom: 20px;
+}
+
+
+/* Announcement */
+.update-section{
+    margin: 16px 30px;
+    display: grid;
+    grid-template-rows: 38vh 30vh;
+}
+
+.announcements{
+    display: flex;
+    flex-direction: column;
+}
+
+.announcements-display{
+    flex: 1;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.announcements > p {
+    color: black;
+    font-size: var(--font-l);
+    font-weight: 600;
 }
