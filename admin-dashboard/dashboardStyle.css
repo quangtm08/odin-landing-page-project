@@ -1,8 +1,8 @@
 :root{
-    --font-s: 0.85em;
-    --font-m: 1em;
-    --font-l: 1.5em;
-    --font-xl: 3em;
+    --font-s: 0.85rem;
+    --font-m: 1rem;
+    --font-l: 1.25rem;
+    --font-xl: 3rem;
 }
 
 html{
@@ -36,9 +36,10 @@ ul{
     display: flex;
     flex-direction: column;
 
+
     color: white;
-    background-color: #1A92D3;
-   
+    background-color: #1A92D3; 
+
 }
 
 
@@ -252,9 +253,79 @@ body > div{
     transition-duration: 150ms;
 }
 
+/*=====================*/
+
 
 
 .dashboard{
     grid-area: dashboard;
-    background-color: #D3D3D3;
+    
+    grid-area: dashboard;
+
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+
+}
+
+.project-section{
+    display: flex;
+    flex-direction: column;
+    margin: 16px 10px;
+    padding: 0 20px;
+}
+
+.project-section > p{
+    color: black;
+    font-size: inherit;
+    font-weight: 600;
+}
+
+.project-cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    flex: 1;
+    grid-auto-rows: 22vh;
+}
+
+.project{
+    width: 100%;
+    background-color: white;
+    height: 100%;
+
+    border-radius: 8px;
+    border-left: solid 10px #F0B42A;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+
+.project-details{
+    padding-left: 20px;
+    padding-right: 40px;
+}
+.project-details p{
+    font-weight: normal;
+    font-size: var(--font-s);
+    margin: 0;
+}
+.project-details h1{
+    font-size: var(--font-l);
+    margin: 24px 0 10px 0;
+}
+
+.project-utilities svg{
+    fill: black;
+    width: 30px;
+    height: 30px;
+    margin-left: 30px;
+}
+
+.project-utilities{
+    align-self: flex-end;
+    padding-right: 40px;
+    padding-bottom: 20px;
 }
