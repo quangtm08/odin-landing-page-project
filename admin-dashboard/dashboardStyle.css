@@ -1,9 +1,9 @@
 :root{
-    --font-s: 0.85rem;
+    --font-xs: 0.8rem;
+    --font-s: 0.9rem;
     --font-m: 1rem;
-    --font-l: 1.25rem;
-    --font-xl: 1.5rem;
-    --font-xxl: 3rem;
+    --font-l: 1.2rem;
+    --font-xl: 1.6rem;
 }
 
 html{
@@ -348,10 +348,31 @@ body > div{
     flex: 1;
     background-color: white;
     border-radius: 8px;
+    padding: 16px 12px 12px 20px;
 }
 
 .announcements > p {
     color: black;
     font-size: var(--font-l);
     font-weight: 600;
+}
+
+
+.announcements-detail{
+    padding: 12px 0;
+}
+
+.announcements-detail p:nth-child(1){
+    font-size: var(--font-s);
+    font-weight: 700;
+    margin: 0 0 4px 0;
+}
+.announcements-detail p:nth-child(2){
+    font-size: var(--font-xs);
+    margin: 0;
+}
+
+.announcements-display div:nth-child(2){
+    border-top: solid 2px lightgray;
+    border-bottom: solid 2px lightgray;
 }
