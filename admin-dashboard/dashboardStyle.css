@@ -22,7 +22,7 @@ body{
     'sidebar topbar'
     'sidebar dashboard';
 
-    background-color: #D3D3D3;
+    background-color: #e2e1e1;
 }
 
 ul{
@@ -342,6 +342,7 @@ body > div{
 .announcements{
     display: flex;
     flex-direction: column;
+    max-height: 100%;
 }
 
 .announcements-display{
@@ -349,16 +350,17 @@ body > div{
     background-color: white;
     border-radius: 8px;
     padding: 16px 12px 12px 20px;
+    overflow-y: auto;
 }
 
-.announcements > p {
+.announcements > p, .trending > p {
     color: black;
     font-size: var(--font-l);
     font-weight: 600;
 }
 
 
-.announcements-detail{
+.announcements-detail, .trending-detail{
     padding: 12px 0;
 }
 
@@ -375,4 +377,43 @@ body > div{
 .announcements-display div:nth-child(2){
     border-top: solid 2px lightgray;
     border-bottom: solid 2px lightgray;
+}
+
+
+
+
+.trending{
+    margin-top: 12px;
+}
+
+.trending-display{
+    background-color: white;
+    padding: 16px 12px 12px 20px;
+    margin: 0;
+    border-radius: 8px;
+}
+
+.trending-detail{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    font-size: var(--font-s);
+    padding-top: 0;
+}
+.trending-detail p:nth-child(2){
+    color: #6B6B6B;
+}
+
+.trending-detail p{
+    margin: 10px;
+}
+
+.trending .avatarPicture{
+    width: 70px;
+    height: 70px;
+    background-image: url("user.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
 }
